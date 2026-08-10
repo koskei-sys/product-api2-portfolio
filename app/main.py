@@ -100,7 +100,7 @@ PORTFOLIO_HTML = """<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Peter Mutethia - Backend Portfolio</title>
+    <title>KOSKEI KIPROP - Backend Portfolio</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -208,9 +208,9 @@ PORTFOLIO_HTML = """<!DOCTYPE html>
     <div class="container">
         <div class="header">
             <h1>Backend Development Portfolio</h1>
-            <h2>PETER MUTETHIA</h2>
-            <p class="admission">C027-01-2632/2024</p>
-            <p>peter.mwithalii24@students.dkut.ac.ke</p>
+            <h2>KOSKEI KIPROP</h2>
+            <p class="admission">C027-01-1885/2023</p>
+            <p>koske.kiprop23@students.dkut.ac.ke</p>
         </div>
 
         <h2>Unit Assignments</h2>
@@ -231,58 +231,58 @@ PORTFOLIO_HTML = """<!DOCTYPE html>
         </div>
 
         <div class="assignment">
-            <a href="https://github.com/helpertesh/github-apis.git">
+            <a href="https://github.com/koskei-sys/git-app">
                 <span class="badge">lab 3</span>
-                <span class="lesson-topic">https://github.com/helpertesh/github-apis.git</span>
+                <span class="lesson-topic">https://github.com/koskei-sys/git-app</span>
             </a>
         </div>
 
         <div class="assignment">
-            <a href="https://github.com/helpertesh/library-api.git">
+            <a href="https://github.com/koskei-sys/library-api">
                 <span class="badge">lab 4</span>
-                <span class="lesson-topic">https://github.com/helpertesh/library-api.git</span>
+                <span class="lesson-topic">https://github.com/koskei-sys/library-api</span>
             </a>
         </div>
 
         <div class="assignment">
-            <a href="https://github.com/helpertesh/crud-api.git">
+            <a href="https://github.com/koskeikiprop23-cloud/Bookstore-api.git">
                 <span class="badge">lab 5</span>
-                <span class="lesson-topic">https://github.com/helpertesh/crud-api.git</span>
+                <span class="lesson-topic">https://github.com/koskeikiprop23-cloud/Bookstore-api.git</span>
             </a>
         </div>
 
         <div class="assignment">
-            <a href="https://github.com/helpertesh/product-api">
+            <a href="https://github.com/koskei-sys/product-api">
                 <span class="badge">lab 6</span>
-                <span class="lesson-topic">https://github.com/helpertesh/product-api</span>
+                <span class="lesson-topic">https://github.com/koskei-sys/product-api</span>
             </a>
         </div>
 
         <div class="assignment">
-                    <a href="https://github.com/helpertesh/healthtrack-api">
+                    <a href="https://github.com/koskei-sys/healthtrack-api">
                         <span class="badge">lab 7</span>
-                        <span class="lesson-topic">https://github.com/helpertesh/healthtrack-api</span>
+                        <span class="lesson-topic">https://github.com/koskei-sys/healthtrack-api</span>
                     </a>
                 </div>
 
         <div class="assignment">
-            <a href="https://github.com/helpertesh/sendit-api-">
+            <a href="https://github.com/koskei-sys/sendit-api">
                 <span class="badge">lab 8</span>
-                <span class="lesson-topic">https://github.com/helpertesh/sendit-api-</span>
+                <span class="lesson-topic">https://github.com/koskei-sys/sendit-api</span>
             </a>
         </div>
 
         <div class="assignment">
-            <a href="https://github.com/helpertesh/clinicguard-api">
+            <a href="https://github.com/koskei-sys/clinicguard-api">
                 <span class="badge">lab 9</span>
-                <span class="lesson-topic">https://github.com/helpertesh/clinicguard-api</span>
+                <span class="lesson-topic">https://github.com/koskei-sys/clinicguard-api</span>
             </a>
         </div>
 
         <div class="assignment">
-            <a href="https://github.com/helpertesh/product-api">
+            <a href="https://github.com/koskei-sys/product-api">
                 <span class="badge">lab 10</span>
-                <span class="lesson-topic">https://github.com/helpertesh/product-api</span>
+                <span class="lesson-topic">https://github.com/koskei-sys/product-api</span>
             </a>
         </div>
 
@@ -295,9 +295,9 @@ PORTFOLIO_HTML = """<!DOCTYPE html>
         <div class="footer">
             Backend Development Unit Portfolio
             <br><br>
-            PETER MUTETHIA
+            koskei kiprop
             <br>
-            C027-01-2632/2024
+            C027-01-1885/2023
         </div>
     </div>
 </body>
